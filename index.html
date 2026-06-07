@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthur Sawalele | Matemática</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 2. MathJax para fórmulas matemáticas -->
+    <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+<header>
+    <h1 id="a">Meu Projeto de HTML</h1>
+    <p>Disciplina: Computadores no Ensino</p>
+</header>
+
+<nav>
+    
+    <a href="#d">Contacto</a>
+</nav>
+<section>
+        <h1 style="text-align: center;">Sobre o Trabalho</h1>
+        <p>Este site foi desenvolvido para demonstrar competências em estruturação HTML, estilização em CSS, habilidades em JavaScript e hospedagem via GitHub Pages.</p>
+    </section>
+
+<section class="hero">
+    <h2>Explorando o Universo dos Números</h2>
+    <p>
+        A matemática é a linguagem da ciência e a chave para compreender o mundo.
+    </p>
+
+    <button onclick="abrirModal('modalSobre')">
+        Sobre Mim
+    </button>
+
+    <button onclick="abrirModal('modalFormula')">
+        Fórmula Favorita
+    </button>
+
+    <button onclick="abrirModal('modalObjetivos')">
+        Objetivos
+    </button>
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>Álgebra Linear</h3>
+        <p>Vetores, matrizes e transformações lineares.</p>
+    </div>
+
+    <div class="card">
+        <h3>Cálculo</h3>
+        <p>Derivadas, integrais e aplicações científicas.</p>
+    </div>
+
+    <div class="card">
+        <h3>Estatística</h3>
+        <p>Análise de dados e tomada de decisões.</p>
+    </div>
+
+</section>
+
+<!-- Modal Sobre -->
+<div id="modalSobre" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal('modalSobre')">&times;</span>
+
+        <h2>Sobre Arthur</h2>
+
+        <p>
+            Arthur Sawalele é um estudante apaixonado pela Matemática,
+            sempre procurando novas aplicações dos modelos matemáticos
+            na ciência, tecnologia e engenharia.
+        </p>
+    </div>
+</div>
+
+<!-- Modal Fórmula -->
+<div id="modalFormula" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal('modalFormula')">&times;</span>
+
+        <h2>Identidade de Euler</h2>
+
+       <p>\[\ e^{iℼ}+1=0 \]</p>
+
+        <p>
+            Uma das equações mais elegantes da matemática.
+        </p>
+    </div>
+</div>
+
+<!-- Modal Objetivos -->
+<div id="modalObjetivos" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal('modalObjetivos')">&times;</span>
+
+        <h2>Objetivos Académicos</h2>
+
+        <ul>
+            <li>Dominar Matemática Aplicada.</li>
+            <li>Desenvolver modelos matemáticos.</li>
+            <li>Contribuir para a investigação científica.</li>
+            <li>Atuar no ensino superior.</li>
+        </ul>
+    </div>
+</div>
+<section style="text-align: center;">
+     <button onclick="abrirModal('modaldados')">Dados do Autor </button>
+</section>
+<div id="modaldados" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal('modaldados')">&times;</span>
+
+        <h2>Dados do Autor</h2>
+
+        <p>Nome: Artur Sawalele Sachimbundo</p>
+            <p>Curso: Ensino da Matemática</p>
+            <p>Ano: 4º Ano</p>
+            
+    </div>
+</div>
+
+
+<footer>
+    <p>© 2026 Artur Sawalele | Matemática</p><p id="d">email:<a href="mailto:artursawalelesachimbundoartur@gmail.com">artursawalelesachimbundoartur@gmail.com</a></p> <p>Contact:<a href="tel:+244928093192">+244 928 093 192</a></p><p>©Angola</p><p><a href="#a">Início</a></p>
+    <p></p>
+</footer>
+
+<script src="java.js"></script>
+
+</body>
+</html>
